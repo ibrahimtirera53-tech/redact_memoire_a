@@ -1,0 +1,108 @@
+/* style.css — Design pro pour Redact_Memoire Quiz */
+
+body {
+    background-color: #f9fafb;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1f2937;
+}
+
+/* Container */
+.quiz-container {
+    max-width: 700px;
+    margin: 50px auto;
+    background: white;
+    border-radius: 1.25rem;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+    padding: 2rem;
+}
+
+/* Titre */
+.quiz-title {
+    font-size: 1.75rem;
+    color: #3b82f6;
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+/* Barre de progression */
+.progress-bar-wrapper {
+    margin-bottom: 1rem;
+}
+.progress-label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+.progress-bar {
+    background-color: #e5e7eb;
+    border-radius: 1rem;
+    overflow: hidden;
+    height: 10px;
+}
+.progress {
+    background-color: #f97316;
+    height: 100%;
+    width: 0%;
+    transition: width 0.4s ease-in-out;
+}
+
+/* Questions */
+.question-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #1e3a8a;
+    margin-bottom: 1rem;
+}
+
+.answer-option {
+    display: block;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.75rem;
+    padding: 0.75rem 1rem;
+    margin-bottom: 0.75rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.answer-option:hover {
+    background-color: #fff7ed;
+    border-color: #f97316;
+}
+
+.answer-option input[type="radio"] {
+    accent-color: #f97316;
+    margin-right: 10px;
+}
+
+/* Boutons */
+.button-nav {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+    margin-top: 1.5rem;
+}
+
+.button-prev {
+    background-color: #e5e7eb;
+    color: #1f2937;
+}
+.button-prev:hover {
+    background-color: #d1d5db;
+}
+
+.button-next {
+    background-color: #f97316;
+    color: white;
+}
+.button-next:hover {
+    background-color: #ea580c;
+}

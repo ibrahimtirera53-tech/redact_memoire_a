@@ -1,0 +1,149 @@
+
+
+
+/* styles.css */
+
+/* === BASE === */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* === HEADER === */
+header {
+    background: #0073e6;
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background 0.3s ease;
+}
+
+.header-links a:hover {
+    background: #005bb5;
+}
+
+/* === SIDE BUTTONS === */
+.side-button-container {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 1000;
+}
+
+.side-button {
+    background: linear-gradient(135deg, #0073e6, #005bb5);
+    color: white;
+    padding: 18px 22px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 160px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.side-button:hover {
+    background: linear-gradient(135deg, #005bb5, #004a99);
+    transform: scale(1.05);
+}
+
+/* === MAIN BUTTONS === */
+.main-button {
+    background: #0073e6;
+    color: white;
+    padding: 30px;
+    margin: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 22px;
+    cursor: pointer;
+    width: 300px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.main-button:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* === SECTION BUTTONS === */
+.button-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+    padding: 30px 15px;
+}
+
+.button-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* === FOOTER === */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #0073e6;
+    color: white;
+    margin-top: 80px;
+}
+
+/* === TIPTAP EDITOR === */
+.editor-content {
+    border: 1px solid #ccc;
+    background: white;
+    padding: 15px;
+    min-height: 200px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .side-button-container {
+        right: 10px;
+    }
+
+    .main-button {
+        width: 90%;
+    }
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-links {
+        justify-content: center;
+    }
+}
